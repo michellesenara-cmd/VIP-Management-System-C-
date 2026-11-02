@@ -4,11 +4,11 @@
 
 **EliteLounge** is a VIP Lounge Point of Sale (POS) system developed using the **C programming language** and the **Visual Studio development environment**. The system is designed to support lounge operations by managing sales transactions and related point-of-sale activities through a user-friendly interface.
 
-## 📌 Project Overview
+## Project Overview
 
 EliteLounge aims to simplify VIP lounge management by providing a centralized system for handling daily POS operations. It demonstrates the practical application of programming concepts, system development, and interface design.
 
-## ✨ Features
+##  Features
 
 - **Sales Management** – Manage point-of-sale transactions.
 - **User-Friendly Interface** – Interact with the system through a structured interface.
@@ -17,13 +17,11 @@ EliteLounge aims to simplify VIP lounge management by providing a centralized sy
 
 > *Note: Update this section according to the exact features implemented in your system.*
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **Programming Language:** C
 - **Development Environment:** Microsoft Visual Studio
 - **Framework:** Visual Studio framework / project framework used
-
-## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -51,7 +49,7 @@ EliteLounge aims to simplify VIP lounge management by providing a centralized sy
 
 5. Build and run the project using Visual Studio.
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 EliteLounge/
@@ -64,14 +62,14 @@ EliteLounge/
 
 *The directory structure may vary depending on your project configuration.*
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Develop a practical POS solution for VIP lounge operations.
 - Apply C programming concepts to a real-world software project.
 - Improve transaction management and operational efficiency.
 - Gain hands-on experience in software development using Visual Studio.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Enhanced sales and transaction reports
 - Inventory management
@@ -79,7 +77,7 @@ EliteLounge/
 - Database integration
 - Receipt generation and printing
 
-## 👩‍💻 Developer
+##  Developer
 
 **Michelle Senara Bandara**
 
