@@ -1,0 +1,19 @@
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\bin\Debug\Database1.mdf
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\bin\Debug\Database1_log.ldf
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\bin\Debug\ELITEPASS LOUNGE.exe.config
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\bin\Debug\ELITEPASS LOUNGE.exe
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\bin\Debug\ELITEPASS LOUNGE.pdb
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\obj\Debug\ELITEPASS LOUNGE.csproj.AssemblyReference.cache
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\obj\Debug\ELITEPASS_LOUNGE.Welcome.resources
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\obj\Debug\ELITEPASS_LOUNGE.Properties.Resources.resources
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\obj\Debug\ELITEPASS LOUNGE.csproj.GenerateResource.cache
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\obj\Debug\ELITEPASS LOUNGE.csproj.CoreCompileInputs.cache
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\obj\Debug\ELITEPASS LOUNGE.exe
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\obj\Debug\ELITEPASS LOUNGE.pdb
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\obj\Debug\ELITEPASS_LOUNGE.Login.resources
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ELITEPASS LOUNGE\ELITEPASS LOUNGE\obj\Debug\ELITEPASS_LOUNGE.RegisterStaff.resources
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ElitePass Lounge\ELITEPASS LOUNGE\obj\Debug\ELITEPASS_LOUNGE.DashBoard.resources
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ElitePass Lounge\ELITEPASS LOUNGE\obj\Debug\ELITEPASS_LOUNGE.Menu.resources
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ElitePass Lounge\ELITEPASS LOUNGE\obj\Debug\ELITEPASS_LOUNGE.VIPMember.resources
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ElitePass Lounge\ELITEPASS LOUNGE\obj\Debug\ELITEPASS_LOUNGE.Billing.resources
+C:\Users\Michelle Senara\OneDrive\Desktop\LAB PROJECT 2.2\ElitePass Lounge\ELITEPASS LOUNGE\obj\Debug\ELITEPASS_LOUNGE.OrderHistory.resources
