@@ -83,6 +83,6 @@ EliteLounge/
 
 Computer Science Undergraduate | Software Development | Creative Designer
 
-## 📄 License
+##  License
 
 This project is available for educational and portfolio purposes. Add an appropriate open-source license if you intend to distribute or reuse the project under specific terms.
